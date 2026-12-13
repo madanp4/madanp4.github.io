@@ -1051,4 +1051,26 @@ if('serviceWorker' in navigator){
   }).catch(function(){})});
 }
 </script>
+<script>
+/* Khutruke 2.0 update notice: shown once per phone. */
+(function(){
+  var V='2.0', KEY='khutruke-seen-version';
+  try{ if(localStorage.getItem(KEY)===V) return; }catch(e){ return; }
+  function show(){
+    var bg=document.createElement('div');
+    bg.setAttribute('role','dialog');bg.setAttribute('aria-modal','true');
+    bg.style.cssText='position:fixed;inset:0;z-index:2147483647;background:rgba(0,0,0,.45);display:flex;align-items:center;justify-content:center;padding:24px;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif';
+    bg.innerHTML='<div style="background:#fff;color:#111;border-radius:28px;max-width:420px;width:100%;padding:28px 26px 22px;box-shadow:0 20px 60px rgba(0,0,0,.25)">'
+      +'<div style="font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#6b7280">Khutruke update</div>'
+      +'<div style="font-size:24px;font-weight:700;margin:6px 0 10px">You’re now using version 2.0</div>'
+      +'<ul style="margin:0 0 20px;padding-left:20px;font-size:16px;line-height:1.5;color:#374151">'
+      +'<li>Receipt scanner fixed. It reads receipts even without internet.</li>'
+      +'<li>New currencies: Japanese Yen (¥) and Qatari Riyal (QR).</li></ul>'
+      +'<div style="text-align:right"><button type="button" style="background:#111;color:#fff;border:0;border-radius:999px;padding:13px 30px;font-size:17px;font-weight:600">Got it</button></div></div>';
+    bg.querySelector('button').onclick=function(){try{localStorage.setItem(KEY,V)}catch(e){} bg.remove();};
+    document.body.appendChild(bg);
+  }
+  if(document.readyState==='complete') setTimeout(show,1500); else window.addEventListener('load',function(){setTimeout(show,1500)});
+})();
+</script>
 </body></html>
