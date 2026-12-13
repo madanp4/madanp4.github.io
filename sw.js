@@ -1,5 +1,5 @@
 // Khutruke offline cache. Bump the version to ship an update.
-const CACHE = 'khutruke-1.0.1-ocrfix';
+const CACHE = 'khutruke-1.0.1-ocr-jpy-qar';
 const FILES = ['./', './index.html', './manifest.webmanifest', './apple-touch-icon.png', './icon-192.png', './icon-512.png'];
 const OCR = ["./ocr/tesseract.min.js", "./ocr/worker.min.js", "./ocr/tesseract-core-lstm.wasm.js", "./ocr/tesseract-core-simd-lstm.wasm.js", "./ocr/tesseract-core-relaxedsimd-lstm.wasm.js", "./ocr/eng.traineddata.gz"];
 self.addEventListener('install', (e) => {
