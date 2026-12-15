@@ -1,7 +1,9 @@
 // Khutruke offline cache. Bump the version to ship an update.
-const VERSION = '2.5.0';
-const CACHE = 'khutruke-2.5.0-2942773';
+const VERSION = '2.5.1';
+const CACHE = 'khutruke-2.5.1-2942773';
 const FILES = ['./', './index.html', './khutruke-extra.js?v=dcde5d94', './manifest.webmanifest', './apple-touch-icon.png', './icon-192.png', './icon-512.png'];
+// Other apps on this same address look after themselves.
+const OTHER_APPS = /^\/faretale(\/|$)/i;
 const OCR = ["./ocr/tesseract.min.js", "./ocr/worker.min.js", "./ocr/tesseract-core-lstm.wasm.js", "./ocr/tesseract-core-simd-lstm.wasm.js", "./ocr/tesseract-core-relaxedsimd-lstm.wasm.js", "./ocr/eng.traineddata.gz"];
 self.addEventListener('install', (e) => {
   e.waitUntil(
@@ -19,11 +21,12 @@ self.addEventListener('message', (e) => {
   if (e.data === 'VERSION' && e.ports[0]) e.ports[0].postMessage(VERSION);
 });
 self.addEventListener('activate', (e) => {
-  e.waitUntil(caches.keys().then((keys) => Promise.all(keys.filter((k) => k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim()));
+  e.waitUntil(caches.keys().then((keys) => Promise.all(keys.filter((k) => k.startsWith('khutruke') && k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim()));
 });
 self.addEventListener('fetch', (e) => {
   const req = e.request;
   if (req.method !== 'GET') return;
+  if (OTHER_APPS.test(new URL(req.url).pathname)) return;
   if (req.mode === 'navigate') {
     // Open the version this phone already has. A newer one is fetched in the background
     // by the next service worker and only used after the person taps Update.
