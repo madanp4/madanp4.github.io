@@ -1,6 +1,6 @@
 // Khutruke offline cache. Bump the version to ship an update.
-const VERSION = '2.2.0';
-const CACHE = 'khutruke-2.2.0-2378272';
+const VERSION = '2.3.0';
+const CACHE = 'khutruke-2.3.0-2900984';
 const FILES = ['./', './index.html', './khutruke-extra.js?v=dcde5d94', './manifest.webmanifest', './apple-touch-icon.png', './icon-192.png', './icon-512.png'];
 const OCR = ["./ocr/tesseract.min.js", "./ocr/worker.min.js", "./ocr/tesseract-core-lstm.wasm.js", "./ocr/tesseract-core-simd-lstm.wasm.js", "./ocr/tesseract-core-relaxedsimd-lstm.wasm.js", "./ocr/eng.traineddata.gz"];
 self.addEventListener('install', (e) => {
