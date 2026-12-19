@@ -1,6 +1,6 @@
 // Khutruke offline cache. Bump the version to ship an update.
-const VERSION = '2.7.0';
-const CACHE = 'khutruke-2.7.0-2973819';
+const VERSION = '2.9.0';
+const CACHE = 'khutruke-2.9.0-3203068';
 // Other apps on this same address look after themselves.
 const OTHER_APPS = /^\/faretale(\/|$)/i;
 const FILES = ['./', './index.html', './khutruke-extra.js?v=dcde5d94', './manifest.webmanifest', './apple-touch-icon.png', './icon-192.png', './icon-512.png'];
