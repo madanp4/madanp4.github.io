@@ -1,8 +1,8 @@
 // Khutruke offline cache. Bump the version to ship an update.
 const VERSION = '2.11.4';
 const CACHE = 'khutruke-2.11.4-3235543';
-// Other apps on this same address look after themselves.
-const OTHER_APPS = /^\/faretale(\/|$)/i;
+// Other apps on this same address look after themselves: every folder except Khutruke's own ocr/.
+const OTHER_APPS = /^\/(?:(?:faretale|quiz-chautari-?)$|(?!ocr\/)[^\/]+\/)/i;
 const FILES = ['./', './index.html', './khutruke-extra.js?v=dcde5d94', './manifest.webmanifest', './apple-touch-icon.png', './icon-192.png', './icon-512.png'];
 const OCR = ["./ocr/tesseract.min.js", "./ocr/worker.min.js", "./ocr/tesseract-core-lstm.wasm.js", "./ocr/tesseract-core-simd-lstm.wasm.js", "./ocr/tesseract-core-relaxedsimd-lstm.wasm.js", "./ocr/eng.traineddata.gz"];
 self.addEventListener('install', (e) => {
