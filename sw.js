@@ -1,6 +1,6 @@
 // Khutruke offline cache. Bump the version to ship an update.
-const VERSION = '2.11.5';
-const CACHE = 'khutruke-2.11.5-3240158';
+const VERSION = '2.11.6';
+const CACHE = 'khutruke-2.11.6-3242064';
 // Other apps on this same address look after themselves: every folder except Khutruke's own ocr/.
 const OTHER_APPS = /^\/(?:(?:faretale|quiz-chautari-?)$|(?!ocr\/)[^\/]+\/)/i;
 const FILES = ['./', './index.html', './khutruke-extra.js?v=dcde5d94', './manifest.webmanifest', './apple-touch-icon.png', './icon-192.png', './icon-512.png'];
