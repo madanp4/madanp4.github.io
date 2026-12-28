@@ -29,7 +29,7 @@ It runs entirely on your phone. There's no account, no server and no ads, and yo
 
 Updates arrive on their own the next time you open the app with internet. Your data stays where it is.
 
-> Tip: removing the home-screen icon also deletes the app's data. Use **Settings → Export backup** first if you want to keep it.
+> Tip: removing the home-screen icon also deletes the app's data. Use **Settings → Backup and data → Export backup** first if you want to keep it.
 
 ## Privacy
 
