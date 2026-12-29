@@ -1,9 +1,9 @@
-// Khutruke offline cache. Bump the version to ship an update.
-const VERSION = '2.14.0';
-const CACHE = 'khutruke-2.14.0-4038040';
-// Other apps on this same address look after themselves: every folder except Khutruke's own ocr/.
+// Mauri offline cache. Bump the version to ship an update.
+const VERSION = '3.0.0';
+const CACHE = 'mauri-3.0.0-3977534';
+// Other apps on this same address look after themselves: every folder except Mauri's own ocr/.
 const OTHER_APPS = /^\/(?:(?:faretale|quiz-chautari-?)$|(?!ocr\/)[^\/]+\/)/i;
-const FILES = ['./', './index.html', './khutruke-extra.js?v=dcde5d94', './manifest.webmanifest', './apple-touch-icon.png', './icon-192.png', './icon-512.png'];
+const FILES = ['./', './index.html', './mauri-extra.js?v=9e1d9a75', './manifest.webmanifest', './apple-touch-icon.png', './icon-192.png', './icon-512.png'];
 const OCR = ["./ocr/tesseract.min.js", "./ocr/worker.min.js", "./ocr/tesseract-core-lstm.wasm.js", "./ocr/tesseract-core-simd-lstm.wasm.js", "./ocr/tesseract-core-relaxedsimd-lstm.wasm.js", "./ocr/eng.traineddata.gz"];
 self.addEventListener('install', (e) => {
   e.waitUntil(
@@ -20,8 +20,9 @@ self.addEventListener('message', (e) => {
   if (e.data === 'SKIP_WAITING') self.skipWaiting();
   if (e.data === 'VERSION' && e.ports[0]) e.ports[0].postMessage(VERSION);
 });
+// The app was called Khutruke before 3.0.0, so clear caches with either name.
 self.addEventListener('activate', (e) => {
-  e.waitUntil(caches.keys().then((keys) => Promise.all(keys.filter((k) => k.startsWith('khutruke') && k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim()));
+  e.waitUntil(caches.keys().then((keys) => Promise.all(keys.filter((k) => /^(?:mauri|khutruke)-/.test(k) && k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim()));
 });
 self.addEventListener('fetch', (e) => {
   const req = e.request;

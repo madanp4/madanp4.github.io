@@ -1,4 +1,4 @@
-/* Khutruke web extras: keep the status-bar area the same colour as the screen under it. */
+/* Mauri web extras: keep the status-bar area the same colour as the screen under it. */
 (function () {
   'use strict';
 

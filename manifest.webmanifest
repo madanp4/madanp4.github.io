@@ -1,14 +1,14 @@
 {
-  "name": "Khutruke",
-  "short_name": "Khutruke",
+  "name": "Mauri",
+  "short_name": "Mauri",
   "description": "Private, offline money tracker: income, expenses, credit cards, loans, budgets and goals.",
   "id": "/",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#0F2140",
-  "theme_color": "#0F2140",
+  "background_color": "#FFB81C",
+  "theme_color": "#FFB81C",
   "icons": [
     {
       "src": "icon-192.png",
