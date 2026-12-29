@@ -59,6 +59,10 @@ Nothing you enter is sent anywhere. Everything is stored on your phone and only 
 
 ## Releases
 
+**3.1** (December 2026)
+- Slower opening animation with the slogan "Small drops. Sweet savings." and new music
+- The logo and opening follow your theme colours
+
 **3.0** (December 2026)
 - New name, Mauri, with a new logo and opening animation
 - Records, App lock and older backup files keep working

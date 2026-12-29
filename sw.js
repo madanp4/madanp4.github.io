@@ -1,6 +1,6 @@
 // Mauri offline cache. Bump the version to ship an update.
-const VERSION = '3.0.0';
-const CACHE = 'mauri-3.0.0-3977534';
+const VERSION = '3.1.0';
+const CACHE = 'mauri-3.1.0-4040785';
 // Other apps on this same address look after themselves: every folder except Mauri's own ocr/.
 const OTHER_APPS = /^\/(?:(?:faretale|quiz-chautari-?)$|(?!ocr\/)[^\/]+\/)/i;
 const FILES = ['./', './index.html', './mauri-extra.js?v=9e1d9a75', './manifest.webmanifest', './apple-touch-icon.png', './icon-192.png', './icon-512.png'];
