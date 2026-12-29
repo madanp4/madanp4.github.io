@@ -1,6 +1,6 @@
 // Mauri offline cache. Bump the version to ship an update.
-const VERSION = '3.1.0';
-const CACHE = 'mauri-3.1.0-4040785';
+const VERSION = '3.1.1';
+const CACHE = 'mauri-3.1.1-3943540';
 // Other apps on this same address look after themselves: every folder except Mauri's own ocr/.
 const OTHER_APPS = /^\/(?:(?:faretale|quiz-chautari-?)$|(?!ocr\/)[^\/]+\/)/i;
 const FILES = ['./', './index.html', './mauri-extra.js?v=9e1d9a75', './manifest.webmanifest', './apple-touch-icon.png', './icon-192.png', './icon-512.png'];
@@ -20,7 +20,7 @@ self.addEventListener('message', (e) => {
   if (e.data === 'SKIP_WAITING') self.skipWaiting();
   if (e.data === 'VERSION' && e.ports[0]) e.ports[0].postMessage(VERSION);
 });
-// The app was called Khutruke before 3.0.0, so clear caches with either name.
+// Clear older caches under both names used so far.
 self.addEventListener('activate', (e) => {
   e.waitUntil(caches.keys().then((keys) => Promise.all(keys.filter((k) => /^(?:mauri|khutruke)-/.test(k) && k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim()));
 });

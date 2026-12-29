@@ -60,6 +60,7 @@ Nothing you enter is sent anywhere. Everything is stored on your phone and only 
 **3.1** (December 2026)
 - Slower opening animation with the slogan "Small drops. Sweet savings." and new music
 - The logo and opening follow your theme colours
+- 3.1.1: the opening has no sound, with a smaller logo and the name and slogan closer to it
 
 **3.0** (December 2026)
 - New name, Mauri, with a new logo and opening animation
