@@ -2,8 +2,6 @@
 
 Mauri (मौरी) is the Nepali word for honey bee. A bee fills its hive one drop at a time, and I built this app to help with everyday money the same way: a simple, private place to keep track of what comes in, what goes out, and what's still owed.
 
-Until version 3.0.0 the app was called Khutruke. It is the same app, and your records carry over.
-
 It runs entirely on your phone. There's no account, no server and no ads, and your records never leave the device.
 
 **Use it:** [madanp4.github.io](https://madanp4.github.io)
@@ -111,7 +109,7 @@ Nothing you enter is sent anywhere. Everything is stored on your phone and only 
 - More accurate receipt scanner
 
 **2.3** (December 2026)
-- Metal finish on every credit card, and three new Khutruke metal cards
+- Metal finish on every credit card, and three new Mauri metal cards
 
 **2.2** (December 2026)
 - Install button
